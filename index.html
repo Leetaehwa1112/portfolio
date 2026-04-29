@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>포트폴리오 | 크리에이티브 디자이너</title>
+  <meta name="description" content="크리에이티브 디자이너 & 개발자 포트폴리오" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;0,9..40,900;1,9..40,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════
+       NAVBAR
+  ══════════════════════════════════ -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#hero" class="nav-logo" id="nav-logo">Portfolio</a>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#services" class="nav-link active" id="nav-services">서비스</a></li>
+        <li><a href="#works"    class="nav-link" id="nav-works">작업물</a></li>
+        <li><a href="#notes"    class="nav-link" id="nav-notes">문의</a></li>
+        <li><a href="#experience" class="nav-link" id="nav-exp">경력</a></li>
+      </ul>
+
+      <div class="nav-contact">
+        <span class="nav-phone">+82 10 1234 5678</span>
+        <a href="tel:+821012345678" class="nav-call-btn" id="nav-call-btn" aria-label="전화하기">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12 19.79 19.79 0 0 1 1.08 3.4 2 2 0 0 1 3.05 1.21h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+        </a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="메뉴 열기">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ══════════════════════════════════
+         HERO SECTION
+    ══════════════════════════════════ -->
+    <section class="hero" id="hero">
+      <div class="hero-inner container">
+
+        <!-- Left column -->
+        <div class="hero-left">
+          <h1 class="hero-heading">
+            <span class="hero-greeting">안녕하세요,</span>
+            <span class="hero-name">저는 <em>태화</em>입니다</span>
+          </h1>
+          <a href="mailto:hello@example.com" class="hero-email" id="hero-email">hello@example.com</a>
+          <div class="hero-exp">
+            <span class="exp-num">10</span>
+            <div class="exp-label">
+              <span>년</span>
+              <span>경력</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Center: Photo + brush stroke -->
+        <div class="hero-center">
+          <div class="brush-wrap">
+            <!-- Brush stroke SVG -->
+            <svg class="brush-svg" viewBox="0 0 520 460" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M110 380 C60 320 20 240 40 160 C60 80 160 30 260 20 C360 10 460 60 490 150 C520 240 470 350 390 390 C310 430 200 410 150 390 C130 383 118 385 110 380Z" fill="#2a7d6e" opacity="0.85"/>
+              <path d="M80 350 C50 290 30 220 60 150 C80 100 140 60 200 50" stroke="#2a7d6e" stroke-width="28" stroke-linecap="round" opacity="0.5"/>
+              <path d="M400 80 C440 120 470 180 460 240" stroke="#2a7d6e" stroke-width="18" stroke-linecap="round" opacity="0.4"/>
+            </svg>
+
+            <!-- Profile photo placeholder -->
+            <div class="profile-photo" id="profile-photo">
+              <div class="profile-avatar">
+                <svg viewBox="0 0 200 260" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="프로필 사진">
+                  <!-- Body / shirt (yellow-orange) -->
+                  <ellipse cx="100" cy="230" rx="75" ry="55" fill="#E8A020"/>
+                  <!-- Neck -->
+                  <rect x="86" y="155" width="28" height="38" rx="8" fill="#D4956A"/>
+                  <!-- Head -->
+                  <ellipse cx="100" cy="130" rx="46" ry="50" fill="#D4956A"/>
+                  <!-- Hat (red beanie) -->
+                  <ellipse cx="100" cy="88" rx="50" ry="14" fill="#CC3333"/>
+                  <rect x="50" y="78" width="100" height="36" rx="6" fill="#CC3333"/>
+                  <!-- Eyes -->
+                  <ellipse cx="84" cy="128" rx="6" ry="6.5" fill="#2a2020"/>
+                  <ellipse cx="116" cy="128" rx="6" ry="6.5" fill="#2a2020"/>
+                  <!-- Eye shine -->
+                  <circle cx="86" cy="126" r="1.8" fill="white"/>
+                  <circle cx="118" cy="126" r="1.8" fill="white"/>
+                  <!-- Smile -->
+                  <path d="M84 148 Q100 162 116 148" stroke="#2a2020" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+                  <!-- Beard stubble -->
+                  <ellipse cx="100" cy="160" rx="28" ry="10" fill="#C07850" opacity="0.4"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right column -->
+        <div class="hero-right">
+          <p class="hero-tagline">아름답고 심플한 것을 디자인합니다.<br/>그리고 제가 하는 일을 사랑합니다.</p>
+          <div class="hero-badge" id="hero-badge">
+            <div class="badge-icon">
+              <!-- Simple tree badge SVG -->
+              <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg" width="60" height="60">
+                <circle cx="30" cy="30" r="29" stroke="#1a2e2e" stroke-width="1.5" fill="none"/>
+                <circle cx="30" cy="30" r="24" stroke="#1a2e2e" stroke-width="0.7" fill="none"/>
+                <!-- Tree -->
+                <path d="M30 44 L30 30" stroke="#1a2e2e" stroke-width="2" stroke-linecap="round"/>
+                <path d="M24 36 L30 28 L36 36Z" fill="#1a2e2e"/>
+                <path d="M22 30 L30 20 L38 30Z" fill="#1a2e2e"/>
+                <path d="M25 24 L30 16 L35 24Z" fill="#1a2e2e"/>
+                <!-- Roots -->
+                <path d="M30 44 L25 48 M30 44 L35 48" stroke="#1a2e2e" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="badge-text">
+              <strong>공인 자격증 보유</strong>
+              <span>전문</span>
+              <span>UI/UX 디자이너</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════
+         SERVICES + WHAT I DO
+    ══════════════════════════════════ -->
+    <section class="services-section" id="services">
+      <div class="services-inner container">
+
+        <!-- Service list (left) -->
+        <div class="service-list">
+          <div class="service-item" id="svc-web">
+            <div class="svc-icon svc-icon--teal">
+              <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="22" height="22">
+                <rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>
+              </svg>
+            </div>
+            <div class="svc-info">
+              <h3 class="svc-title">웹사이트 디자인</h3>
+              <p class="svc-count">76개 프로젝트</p>
+            </div>
+          </div>
+
+          <div class="service-item" id="svc-app">
+            <div class="svc-icon svc-icon--yellow">
+              <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="22" height="22">
+                <rect x="5" y="2" width="14" height="20" rx="2"/><circle cx="12" cy="17" r="1" fill="white" stroke="none"/>
+              </svg>
+            </div>
+            <div class="svc-info">
+              <h3 class="svc-title">모바일 앱 디자인</h3>
+              <p class="svc-count">63개 프로젝트</p>
+            </div>
+          </div>
+
+          <div class="service-item" id="svc-brand">
+            <div class="svc-icon svc-icon--orange">
+              <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="22" height="22">
+                <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/>
+              </svg>
+            </div>
+            <div class="svc-info">
+              <h3 class="svc-title">브랜드 아이덴티티</h3>
+              <p class="svc-count">47개 프로젝트</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Divider -->
+        <div class="services-divider" aria-hidden="true"></div>
+
+        <!-- What I help (right) -->
+        <div class="help-section" id="works">
+          <h2 class="help-heading">어떤 도움을 드릴까요?</h2>
+          <p class="help-desc">
+            문제 해결을 위한 솔루션 탐색부터 실행까지 함께합니다.
+            프로세스 디자인을 통해 디지털 제품을 만들고, 비즈니스 성장을 지원합니다.
+          </p>
+          <p class="help-desc">
+            사용자 중심의 디자인 프로세스로 더 나은 디지털 경험을 만들어 드립니다.
+            비즈니스가 더 빠르게 성장할 수 있도록 돕겠습니다.
+          </p>
+          <div class="help-stats">
+            <div class="stat" id="stat-projects">
+              <span class="stat-num">285+</span>
+              <span class="stat-label">완료된 프로젝트</span>
+            </div>
+            <div class="stat" id="stat-clients">
+              <span class="stat-num">190+</span>
+              <span class="stat-label">만족한 클라이언트</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════
+         EXPERIENCE (simple)
+    ══════════════════════════════════ -->
+    <section class="experience-section" id="experience">
+      <div class="container">
+        <h2 class="section-title">경력 사항</h2>
+        <div class="exp-grid">
+          <div class="exp-card" id="exp-1">
+            <span class="exp-year">2022 – 현재</span>
+            <h3 class="exp-role">시니어 UI/UX 디자이너</h3>
+            <p class="exp-company">크리에이티브 스튜디오</p>
+            <p class="exp-desc">웹·모바일 인터페이스 디자인, 디자인 시스템 구축, 사용자 리서치 수행.</p>
+          </div>
+          <div class="exp-card" id="exp-2">
+            <span class="exp-year">2019 – 2022</span>
+            <h3 class="exp-role">프론트엔드 개발자</h3>
+            <p class="exp-company">디지털 에이전시</p>
+            <p class="exp-desc">React와 최신 CSS 기법으로 반응형 웹 애플리케이션 개발.</p>
+          </div>
+          <div class="exp-card" id="exp-3">
+            <span class="exp-year">2017 – 2019</span>
+            <h3 class="exp-role">비주얼 디자이너</h3>
+            <p class="exp-company">프리랜서</p>
+            <p class="exp-desc">브랜드 아이덴티티, 인쇄물 디자인, 마케팅 자료 제작.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════
+         NOTES / CONTACT
+    ══════════════════════════════════ -->
+    <section class="notes-section" id="notes">
+      <div class="container notes-inner">
+        <div class="notes-text">
+          <h2 class="section-title">함께 만들어요</h2>
+          <p class="notes-desc">프로젝트 아이디어가 있으신가요? 언제든지 연락주세요.<br/>함께 멋진 것을 만들어 봅시다.</p>
+          <a href="mailto:hello@example.com" class="cta-btn" id="cta-email">연락하기 →</a>
+        </div>
+        <div class="notes-links">
+          <a href="mailto:hello@example.com" class="notes-link" id="link-email">hello@example.com</a>
+          <a href="https://github.com" target="_blank" rel="noopener" class="notes-link" id="link-github">GitHub</a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener" class="notes-link" id="link-linkedin">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="footer-logo">Portfolio</span>
+      <p class="footer-copy">© 2026 · 디자인 & 개발 with ♥</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
