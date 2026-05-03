@@ -1,0 +1,51 @@
+<header id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-sm border-b border-border transition-all duration-300">
+  <nav class="max-w-7xl mx-auto px-6 lg:px-12 h-16 flex items-center justify-between">
+
+    <!-- Logo -->
+    <a href="#hero" class="flex items-center gap-2 group">
+      <div class="w-8 h-8 bg-ink rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-200">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M3 8 L8 3 L13 8 L8 13 Z" fill="white"/>
+        </svg>
+      </div>
+    </a>
+
+    <!-- Desktop Nav Links -->
+    <ul class="hidden md:flex items-center gap-8">
+      <li><a href="#about"     class="nav-link text-sm text-muted hover:text-ink transition-colors duration-200">About Me</a></li>
+      <li><a href="#portfolio" class="nav-link text-sm text-muted hover:text-ink transition-colors duration-200">Portfolio</a></li>
+      <li><a href="#services"  class="nav-link text-sm text-muted hover:text-ink transition-colors duration-200">Services</a></li>
+      <li><a href="#contact"   class="nav-link text-sm text-muted hover:text-ink transition-colors duration-200">Blog</a></li>
+    </ul>
+
+    <!-- CTA Button -->
+    <a href="#contact" class="hidden md:inline-flex items-center gap-1 text-sm border border-ink px-4 py-2 rounded-full hover:bg-ink hover:text-white transition-all duration-200">
+      Book a Call
+      <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" class="ml-0.5">
+        <path d="M2 10L10 2M10 2H4M10 2V8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </a>
+
+    <!-- Hamburger (mobile) -->
+    <button id="hamburger" class="md:hidden flex flex-col gap-1.5 p-1" aria-label="메뉴 열기">
+      <span class="ham-line block w-6 h-px bg-ink transition-all duration-300"></span>
+      <span class="ham-line block w-6 h-px bg-ink transition-all duration-300"></span>
+      <span class="ham-line block w-4 h-px bg-ink transition-all duration-300"></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="md:hidden hidden border-t border-border bg-white">
+    <ul class="flex flex-col px-6 py-4 gap-4">
+      <li><a href="#about"     class="mobile-nav-link text-sm text-muted hover:text-ink transition-colors duration-200 block py-1">About Me</a></li>
+      <li><a href="#portfolio" class="mobile-nav-link text-sm text-muted hover:text-ink transition-colors duration-200 block py-1">Portfolio</a></li>
+      <li><a href="#services"  class="mobile-nav-link text-sm text-muted hover:text-ink transition-colors duration-200 block py-1">Services</a></li>
+      <li><a href="#contact"   class="mobile-nav-link text-sm text-muted hover:text-ink transition-colors duration-200 block py-1">Blog</a></li>
+      <li class="pt-2 border-t border-border">
+        <a href="#contact" class="mobile-nav-link inline-flex items-center gap-1 text-sm border border-ink px-4 py-2 rounded-full hover:bg-ink hover:text-white transition-all duration-200">
+          Book a Call ↗
+        </a>
+      </li>
+    </ul>
+  </div>
+</header>

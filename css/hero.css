@@ -1,0 +1,35 @@
+/* ─── Hero ───────────────────────────────────────────── */
+.hero-title {
+  font-family: 'DM Serif Display', serif;
+  font-size: clamp(80px, 14vw, 180px);
+  line-height: 0.9;
+  letter-spacing: -0.02em;
+}
+
+@media (max-width: 640px) {
+  .hero-title {
+    font-size: clamp(64px, 20vw, 100px);
+  }
+}
+
+/* ─── Scroll-down bounce arrow ──────────────────────── */
+.scroll-arrow {
+  display: inline-block;
+  animation: bounce-y 1.6s ease-in-out infinite;
+}
+
+@keyframes bounce-y {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(5px); }
+}
+
+/* ─── Grayscale photo placeholder ───────────────────── */
+.photo-placeholder {
+  filter: grayscale(100%) contrast(1.05);
+}
+
+/* ─── Counter number ─────────────────────────────────── */
+.counter {
+  font-family: 'DM Serif Display', serif;
+  font-size: inherit;
+}

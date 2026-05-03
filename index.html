@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex Nova — Product Designer</title>
+
+  <!-- Tailwind CSS (CDN) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind custom theme -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"DM Serif Display"', 'serif'],
+            sans:  ['Inter', 'sans-serif'],
+          },
+          colors: {
+            ink:    '#111111',
+            muted:  '#666666',
+            border: '#e5e5e5',
+          },
+        },
+      },
+    }
+  </script>
+
+  <!-- Component styles (one <link> per section) -->
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/navbar.css" />
+  <link rel="stylesheet" href="css/hero.css" />
+  <link rel="stylesheet" href="css/about.css" />
+  <link rel="stylesheet" href="css/portfolio.css" />
+  <link rel="stylesheet" href="css/services.css" />
+  <link rel="stylesheet" href="css/contact.css" />
+</head>
+<body class="bg-white text-ink font-sans antialiased">
+
+  <!-- ── Navbar ─────────────────────────────────────── -->
+  <!-- source: components/navbar.html -->
+  <header id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-sm border-b border-border transition-all duration-300">
+    <nav class="max-w-7xl mx-auto px-6 lg:px-12 h-16 flex items-center justify-between">
+      <a href="#hero" class="flex items-center gap-2 group">
+        <div class="w-8 h-8 bg-ink rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-200">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M3 8 L8 3 L13 8 L8 13 Z" fill="white"/>
+          </svg>
+        </div>
+      </a>
+      <ul class="hidden md:flex items-center gap-8">
+        <li><a href="#about"     class="nav-link text-sm text-muted hover:text-ink transition-colors duration-200">About Me</a></li>
+        <li><a href="#portfolio" class="nav-link text-sm text-muted hover:text-ink transition-colors duration-200">Portfolio</a></li>
+        <li><a href="#services"  class="nav-link text-sm text-muted hover:text-ink transition-colors duration-200">Services</a></li>
+        <li><a href="#contact"   class="nav-link text-sm text-muted hover:text-ink transition-colors duration-200">Blog</a></li>
+      </ul>
+      <a href="#contact" class="hidden md:inline-flex items-center gap-1 text-sm border border-ink px-4 py-2 rounded-full hover:bg-ink hover:text-white transition-all duration-200">
+        Book a Call
+        <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" class="ml-0.5">
+          <path d="M2 10L10 2M10 2H4M10 2V8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+      <button id="hamburger" class="md:hidden flex flex-col gap-1.5 p-1" aria-label="메뉴 열기">
+        <span class="ham-line block w-6 h-px bg-ink transition-all duration-300"></span>
+        <span class="ham-line block w-6 h-px bg-ink transition-all duration-300"></span>
+        <span class="ham-line block w-4 h-px bg-ink transition-all duration-300"></span>
+      </button>
+    </nav>
+    <div id="mobile-menu" class="md:hidden hidden border-t border-border bg-white">
+      <ul class="flex flex-col px-6 py-4 gap-4">
+        <li><a href="#about"     class="mobile-nav-link text-sm text-muted hover:text-ink transition-colors duration-200 block py-1">About Me</a></li>
+        <li><a href="#portfolio" class="mobile-nav-link text-sm text-muted hover:text-ink transition-colors duration-200 block py-1">Portfolio</a></li>
+        <li><a href="#services"  class="mobile-nav-link text-sm text-muted hover:text-ink transition-colors duration-200 block py-1">Services</a></li>
+        <li><a href="#contact"   class="mobile-nav-link text-sm text-muted hover:text-ink transition-colors duration-200 block py-1">Blog</a></li>
+        <li class="pt-2 border-t border-border">
+          <a href="#contact" class="mobile-nav-link inline-flex items-center gap-1 text-sm border border-ink px-4 py-2 rounded-full hover:bg-ink hover:text-white transition-all duration-200">
+            Book a Call ↗
+          </a>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ── Hero ──────────────────────────────────────── -->
+  <!-- source: components/hero.html -->
+  <section id="hero" class="relative min-h-screen flex flex-col overflow-hidden pt-16">
+    <div class="vertical-label-left absolute left-4 lg:left-8 top-1/2 -translate-y-1/2 hidden lg:flex items-center gap-3 z-10">
+      <span class="text-xs tracking-[0.3em] text-muted uppercase writing-vertical">Product Designer</span>
+      <div class="h-16 w-px bg-border"></div>
+    </div>
+    <div class="vertical-label-right absolute right-4 lg:right-8 top-1/2 -translate-y-1/2 hidden lg:flex items-center gap-3 z-10">
+      <div class="h-16 w-px bg-border"></div>
+      <span class="text-xs tracking-[0.3em] text-muted writing-vertical">2024</span>
+    </div>
+    <div class="flex-1 flex flex-col lg:flex-row max-w-7xl mx-auto w-full px-6 lg:px-24 py-12 lg:py-0">
+      <div class="flex-1 flex flex-col justify-center relative z-10 order-2 lg:order-1">
+        <div class="flex gap-8 mb-8 lg:mb-12 fade-in-up" style="animation-delay: 0.1s;">
+          <div>
+            <div class="text-2xl font-serif leading-none">+<span class="counter" data-target="200">0</span></div>
+            <div class="text-xs text-muted mt-1 tracking-wide">Project completed</div>
+          </div>
+          <div>
+            <div class="text-2xl font-serif leading-none">+<span class="counter" data-target="50">0</span></div>
+            <div class="text-xs text-muted mt-1 tracking-wide">Startup raised</div>
+          </div>
+        </div>
+        <h1 class="hero-title font-serif leading-none text-ink fade-in-up" style="animation-delay: 0.2s;">Hello</h1>
+        <p class="text-base lg:text-lg text-muted mt-4 lg:mt-6 font-light fade-in-up" style="animation-delay: 0.35s;">
+          — It's Alex Nova, a design wizard
+        </p>
+        <div class="mt-12 lg:mt-20 fade-in-up" style="animation-delay: 0.5s;">
+          <a href="#about" class="inline-flex items-center gap-2 text-xs text-muted tracking-widest uppercase hover:text-ink transition-colors duration-200">
+            Scroll down <span class="scroll-arrow">↓</span>
+          </a>
+        </div>
+      </div>
+      <div class="flex-shrink-0 w-full lg:w-[45%] flex items-end justify-center lg:justify-end relative order-1 lg:order-2 mb-8 lg:mb-0">
+        <div class="photo-placeholder w-64 sm:w-72 lg:w-80 xl:w-96 aspect-[3/4] bg-gradient-to-b from-gray-200 to-gray-400 relative overflow-hidden rounded-sm">
+          <svg viewBox="0 0 300 400" fill="none" xmlns="http://www.w3.org/2000/svg" class="absolute inset-0 w-full h-full">
+            <rect width="300" height="400" fill="#d1d5db"/>
+            <ellipse cx="150" cy="310" rx="100" ry="120" fill="#9ca3af"/>
+            <path d="M80 290 Q100 260 120 250 L150 270 L180 250 Q200 260 220 290 L240 400 H60 Z" fill="#6b7280"/>
+            <path d="M130 250 L150 270 L170 250 L160 240 L150 260 L140 240 Z" fill="#e5e7eb"/>
+            <rect x="138" y="210" width="24" height="40" rx="8" fill="#9ca3af"/>
+            <ellipse cx="150" cy="190" rx="52" ry="60" fill="#b0b7c3"/>
+            <ellipse cx="150" cy="148" rx="54" ry="36" fill="#4b5563"/>
+            <path d="M96 168 Q90 140 100 120 Q120 90 150 88 Q180 90 200 120 Q210 140 204 168" fill="#4b5563"/>
+            <rect x="118" y="188" width="26" height="16" rx="8" stroke="#374151" stroke-width="2" fill="none"/>
+            <rect x="156" y="188" width="26" height="16" rx="8" stroke="#374151" stroke-width="2" fill="none"/>
+            <line x1="144" y1="196" x2="156" y2="196" stroke="#374151" stroke-width="2"/>
+            <line x1="108" y1="196" x2="118" y2="196" stroke="#374151" stroke-width="1.5"/>
+            <line x1="182" y1="196" x2="192" y2="196" stroke="#374151" stroke-width="1.5"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── About ──────────────────────────────────────── -->
+  <!-- source: components/about.html -->
+  <section id="about" class="py-24 lg:py-32 border-t border-border">
+    <div class="max-w-7xl mx-auto px-6 lg:px-24">
+      <div class="section-label flex items-center gap-4 mb-16 reveal">
+        <span class="text-xs tracking-[0.4em] text-muted uppercase">01 — About Me</span>
+        <div class="flex-1 h-px bg-border"></div>
+      </div>
+      <div class="grid lg:grid-cols-2 gap-16 lg:gap-24 items-center">
+        <div class="reveal order-2 lg:order-1">
+          <div class="relative">
+            <div class="about-photo w-full max-w-sm mx-auto aspect-square bg-gradient-to-br from-gray-100 to-gray-300 overflow-hidden rounded-sm">
+              <svg viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+                <rect width="400" height="400" fill="#e5e7eb"/>
+                <ellipse cx="200" cy="420" rx="160" ry="160" fill="#9ca3af"/>
+                <ellipse cx="200" cy="220" rx="80"  ry="95"  fill="#b0b7c3"/>
+                <ellipse cx="200" cy="148" rx="82"  ry="55"  fill="#4b5563"/>
+                <rect x="176" y="220" width="48" height="60" rx="10" fill="#9ca3af"/>
+                <rect x="116" y="282" width="26" height="16" rx="8" stroke="#374151" stroke-width="2" fill="none"/>
+                <rect x="158" y="282" width="26" height="16" rx="8" stroke="#374151" stroke-width="2" fill="none"/>
+                <line x1="142" y1="290" x2="158" y2="290" stroke="#374151" stroke-width="2"/>
+              </svg>
+            </div>
+            <div class="absolute -bottom-4 -right-4 w-24 h-24 border border-border hidden lg:block"></div>
+          </div>
+        </div>
+        <div class="order-1 lg:order-2 reveal" style="transition-delay: 0.15s;">
+          <h2 class="font-serif text-4xl lg:text-5xl leading-tight mb-6">
+            Crafting digital<br/><em>experiences</em> that matter
+          </h2>
+          <p class="text-muted text-base leading-relaxed mb-6">
+            Hi, I'm Alex Nova — a product designer with 8+ years of experience creating intuitive and beautiful digital products. I work at the intersection of design thinking, user psychology, and modern technology.
+          </p>
+          <p class="text-muted text-base leading-relaxed mb-10">
+            From early-stage startups to Fortune 500 companies, I've helped over 200 teams ship products that people actually love to use.
+          </p>
+          <div class="flex flex-wrap gap-2">
+            <span class="skill-tag">UI Design</span>
+            <span class="skill-tag">UX Research</span>
+            <span class="skill-tag">Prototyping</span>
+            <span class="skill-tag">Figma</span>
+            <span class="skill-tag">Design Systems</span>
+            <span class="skill-tag">Framer</span>
+            <span class="skill-tag">Motion Design</span>
+            <span class="skill-tag">Branding</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Portfolio ──────────────────────────────────── -->
+  <!-- source: components/portfolio.html -->
+  <section id="portfolio" class="py-24 lg:py-32 border-t border-border bg-gray-50">
+    <div class="max-w-7xl mx-auto px-6 lg:px-24">
+      <div class="section-label flex items-center gap-4 mb-6 reveal">
+        <span class="text-xs tracking-[0.4em] text-muted uppercase">02 — Portfolio</span>
+        <div class="flex-1 h-px bg-border"></div>
+      </div>
+      <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between mb-16 gap-4 reveal">
+        <h2 class="font-serif text-4xl lg:text-5xl leading-tight">Selected<br/><em>Works</em></h2>
+        <a href="#" class="inline-flex items-center gap-2 text-sm text-muted hover:text-ink transition-colors duration-200 group">
+          View all projects
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" class="group-hover:translate-x-1 transition-transform duration-200">
+            <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <article class="portfolio-card group cursor-pointer reveal">
+          <div class="overflow-hidden aspect-[4/3] relative rounded-sm">
+            <div class="w-full h-full bg-gradient-to-br from-gray-300 to-gray-500">
+              <svg viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+                <rect width="400" height="300" fill="#d1d5db"/>
+                <rect x="60" y="40" width="280" height="180" rx="8" fill="#9ca3af"/>
+                <rect x="80" y="60" width="200" height="12" rx="4" fill="#e5e7eb"/>
+                <rect x="80" y="84" width="140" height="8"  rx="4" fill="#d1d5db"/>
+                <rect x="80" y="112" width="240" height="80" rx="4" fill="#b0b7c3"/>
+                <circle cx="310" cy="230" r="24" fill="#6b7280"/>
+              </svg>
+            </div>
+            <div class="card-overlay absolute inset-0 bg-ink/80 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+              <span class="text-white text-sm tracking-widest uppercase">View Project ↗</span>
+            </div>
+          </div>
+          <div class="pt-4">
+            <div class="text-xs text-muted tracking-widest uppercase mb-1">Fintech · 2024</div>
+            <h3 class="font-serif text-xl group-hover:underline decoration-1 underline-offset-4">NeoBank Dashboard</h3>
+          </div>
+        </article>
+
+        <article class="portfolio-card group cursor-pointer reveal" style="transition-delay: 0.1s;">
+          <div class="overflow-hidden aspect-[4/3] relative rounded-sm">
+            <div class="w-full h-full bg-gradient-to-br from-gray-200 to-gray-400">
+              <svg viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+                <rect width="400" height="300" fill="#e5e7eb"/>
+                <circle cx="200" cy="130" r="80" fill="#9ca3af"/>
+                <circle cx="200" cy="130" r="55" fill="#d1d5db"/>
+                <circle cx="200" cy="130" r="30" fill="#6b7280"/>
+                <rect x="60" y="230" width="280" height="8" rx="4" fill="#9ca3af"/>
+                <rect x="100" y="250" width="200" height="6" rx="3" fill="#b0b7c3"/>
+              </svg>
+            </div>
+            <div class="card-overlay absolute inset-0 bg-ink/80 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+              <span class="text-white text-sm tracking-widest uppercase">View Project ↗</span>
+            </div>
+          </div>
+          <div class="pt-4">
+            <div class="text-xs text-muted tracking-widest uppercase mb-1">Branding · 2023</div>
+            <h3 class="font-serif text-xl group-hover:underline decoration-1 underline-offset-4">Orbit Brand Identity</h3>
+          </div>
+        </article>
+
+        <article class="portfolio-card group cursor-pointer reveal" style="transition-delay: 0.2s;">
+          <div class="overflow-hidden aspect-[4/3] relative rounded-sm">
+            <div class="w-full h-full bg-gradient-to-br from-gray-400 to-gray-600">
+              <svg viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+                <rect width="400" height="300" fill="#9ca3af"/>
+                <rect x="40" y="30" width="140" height="240" rx="12" fill="#e5e7eb"/>
+                <rect x="55" y="50" width="110" height="20"  rx="4"  fill="#9ca3af"/>
+                <rect x="55" y="82" width="110" height="100" rx="4"  fill="#d1d5db"/>
+                <rect x="220" y="30" width="140" height="240" rx="12" fill="#374151"/>
+                <rect x="235" y="50" width="110" height="20"  rx="4"  fill="#4b5563"/>
+                <rect x="235" y="82" width="110" height="100" rx="4"  fill="#6b7280"/>
+              </svg>
+            </div>
+            <div class="card-overlay absolute inset-0 bg-ink/80 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+              <span class="text-white text-sm tracking-widest uppercase">View Project ↗</span>
+            </div>
+          </div>
+          <div class="pt-4">
+            <div class="text-xs text-muted tracking-widest uppercase mb-1">App Design · 2023</div>
+            <h3 class="font-serif text-xl group-hover:underline decoration-1 underline-offset-4">Wellness Mobile App</h3>
+          </div>
+        </article>
+
+        <article class="portfolio-card group cursor-pointer reveal">
+          <div class="overflow-hidden aspect-[4/3] relative rounded-sm">
+            <div class="w-full h-full bg-gradient-to-br from-gray-100 to-gray-300">
+              <svg viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+                <rect width="400" height="300" fill="#f3f4f6"/>
+                <rect x="30" y="30" width="160" height="100" rx="6" fill="#d1d5db"/>
+                <rect x="210" y="30" width="160" height="100" rx="6" fill="#9ca3af"/>
+                <rect x="30" y="150" width="100" height="120" rx="6" fill="#b0b7c3"/>
+                <rect x="150" y="150" width="220" height="55"  rx="6" fill="#d1d5db"/>
+                <rect x="150" y="215" width="220" height="55"  rx="6" fill="#e5e7eb"/>
+              </svg>
+            </div>
+            <div class="card-overlay absolute inset-0 bg-ink/80 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+              <span class="text-white text-sm tracking-widest uppercase">View Project ↗</span>
+            </div>
+          </div>
+          <div class="pt-4">
+            <div class="text-xs text-muted tracking-widest uppercase mb-1">Web Design · 2023</div>
+            <h3 class="font-serif text-xl group-hover:underline decoration-1 underline-offset-4">Editorial Platform UI</h3>
+          </div>
+        </article>
+
+        <article class="portfolio-card group cursor-pointer reveal" style="transition-delay: 0.1s;">
+          <div class="overflow-hidden aspect-[4/3] relative rounded-sm">
+            <div class="w-full h-full bg-gradient-to-br from-gray-500 to-gray-700">
+              <svg viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+                <rect width="400" height="300" fill="#6b7280"/>
+                <polygon points="200,40 360,260 40,260" fill="#9ca3af"/>
+                <polygon points="200,80 320,240 80,240"  fill="#4b5563"/>
+                <circle cx="200" cy="180" r="30" fill="#e5e7eb"/>
+              </svg>
+            </div>
+            <div class="card-overlay absolute inset-0 bg-ink/80 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+              <span class="text-white text-sm tracking-widest uppercase">View Project ↗</span>
+            </div>
+          </div>
+          <div class="pt-4">
+            <div class="text-xs text-muted tracking-widest uppercase mb-1">Motion · 2022</div>
+            <h3 class="font-serif text-xl group-hover:underline decoration-1 underline-offset-4">Prism Motion System</h3>
+          </div>
+        </article>
+
+        <article class="portfolio-card group cursor-pointer reveal" style="transition-delay: 0.2s;">
+          <div class="overflow-hidden aspect-[4/3] relative rounded-sm">
+            <div class="w-full h-full bg-gradient-to-br from-gray-300 to-gray-500">
+              <svg viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+                <rect width="400" height="300" fill="#d1d5db"/>
+                <rect x="50" y="50" width="300" height="200" rx="16" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+                <circle cx="110" cy="110" r="40" fill="#9ca3af"/>
+                <rect x="170" y="90"  width="140" height="12" rx="4" fill="#6b7280"/>
+                <rect x="170" y="114" width="100" height="8"  rx="4" fill="#b0b7c3"/>
+                <rect x="70"  y="170" width="260" height="1"  fill="#e5e7eb"/>
+                <rect x="70"  y="190" width="180" height="8"  rx="4" fill="#d1d5db"/>
+                <rect x="70"  y="210" width="220" height="8"  rx="4" fill="#e5e7eb"/>
+              </svg>
+            </div>
+            <div class="card-overlay absolute inset-0 bg-ink/80 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+              <span class="text-white text-sm tracking-widest uppercase">View Project ↗</span>
+            </div>
+          </div>
+          <div class="pt-4">
+            <div class="text-xs text-muted tracking-widest uppercase mb-1">Design System · 2022</div>
+            <h3 class="font-serif text-xl group-hover:underline decoration-1 underline-offset-4">Atlas Design System</h3>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Services ───────────────────────────────────── -->
+  <!-- source: components/services.html -->
+  <section id="services" class="py-24 lg:py-32 border-t border-border">
+    <div class="max-w-7xl mx-auto px-6 lg:px-24">
+      <div class="section-label flex items-center gap-4 mb-16 reveal">
+        <span class="text-xs tracking-[0.4em] text-muted uppercase">03 — Services</span>
+        <div class="flex-1 h-px bg-border"></div>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-px bg-border">
+        <div class="service-card bg-white p-8 lg:p-10 reveal">
+          <div class="text-3xl mb-6 font-serif">01</div>
+          <h3 class="font-serif text-xl mb-3">UI / UX Design</h3>
+          <p class="text-muted text-sm leading-relaxed">End-to-end product design from wireframes to polished high-fidelity interfaces that delight users.</p>
+        </div>
+        <div class="service-card bg-white p-8 lg:p-10 reveal" style="transition-delay: 0.1s;">
+          <div class="text-3xl mb-6 font-serif">02</div>
+          <h3 class="font-serif text-xl mb-3">Brand Identity</h3>
+          <p class="text-muted text-sm leading-relaxed">Building cohesive visual identities — logos, typography, color systems — that make brands unforgettable.</p>
+        </div>
+        <div class="service-card bg-white p-8 lg:p-10 reveal" style="transition-delay: 0.2s;">
+          <div class="text-3xl mb-6 font-serif">03</div>
+          <h3 class="font-serif text-xl mb-3">Design Systems</h3>
+          <p class="text-muted text-sm leading-relaxed">Creating scalable component libraries and design tokens that keep teams in sync at any scale.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Contact ────────────────────────────────────── -->
+  <!-- source: components/contact.html -->
+  <section id="contact" class="py-24 lg:py-32 border-t border-border bg-ink text-white">
+    <div class="max-w-7xl mx-auto px-6 lg:px-24">
+      <div class="section-label flex items-center gap-4 mb-16 reveal">
+        <span class="text-xs tracking-[0.4em] text-white/50 uppercase">04 — Contact</span>
+        <div class="flex-1 h-px bg-white/10"></div>
+      </div>
+      <div class="grid lg:grid-cols-2 gap-16 lg:gap-24">
+        <div class="reveal">
+          <h2 class="font-serif text-4xl lg:text-6xl leading-tight mb-8">
+            Let's create<br/><em>something</em><br/>great together.
+          </h2>
+          <p class="text-white/60 text-base leading-relaxed mb-10">
+            Have a project in mind? I'd love to hear about it. Send me a message and let's schedule a call.
+          </p>
+          <div class="space-y-4 mb-10">
+            <a href="mailto:alex@alexnova.design" class="flex items-center gap-3 text-white/80 hover:text-white transition-colors duration-200 group">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2 4L8 9L14 4M2 4H14V12H2V4Z" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span class="text-sm group-hover:underline underline-offset-4">alex@alexnova.design</span>
+            </a>
+            <a href="tel:+1234567890" class="flex items-center gap-3 text-white/80 hover:text-white transition-colors duration-200 group">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 2H6L7 5L5.5 6.5C6.5 8.5 7.5 9.5 9.5 10.5L11 9L14 10V12C14 13.1 13.1 14 12 14C6.5 14 2 9.5 2 4C2 2.9 2.9 2 4 2Z" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span class="text-sm group-hover:underline underline-offset-4">+1 (234) 567-890</span>
+            </a>
+          </div>
+          <div class="flex gap-4">
+            <a href="#" class="social-link" aria-label="Behance">Be</a>
+            <a href="#" class="social-link" aria-label="Dribbble">Dr</a>
+            <a href="#" class="social-link" aria-label="LinkedIn">Li</a>
+            <a href="#" class="social-link" aria-label="GitHub">Gh</a>
+          </div>
+        </div>
+        <div class="reveal" style="transition-delay: 0.15s;">
+          <form id="contact-form" class="space-y-5" novalidate>
+            <div>
+              <label for="name" class="block text-xs text-white/50 tracking-widest uppercase mb-2">Name</label>
+              <input id="name" type="text" placeholder="Your name"
+                class="contact-input w-full bg-transparent border border-white/20 rounded-sm px-4 py-3 text-sm text-white placeholder-white/30 focus:outline-none focus:border-white/60 transition-colors duration-200" required />
+            </div>
+            <div>
+              <label for="email" class="block text-xs text-white/50 tracking-widest uppercase mb-2">Email</label>
+              <input id="email" type="email" placeholder="your@email.com"
+                class="contact-input w-full bg-transparent border border-white/20 rounded-sm px-4 py-3 text-sm text-white placeholder-white/30 focus:outline-none focus:border-white/60 transition-colors duration-200" required />
+            </div>
+            <div>
+              <label for="message" class="block text-xs text-white/50 tracking-widest uppercase mb-2">Message</label>
+              <textarea id="message" rows="5" placeholder="Tell me about your project..."
+                class="contact-input w-full bg-transparent border border-white/20 rounded-sm px-4 py-3 text-sm text-white placeholder-white/30 focus:outline-none focus:border-white/60 transition-colors duration-200 resize-none" required></textarea>
+            </div>
+            <button type="submit"
+              class="w-full bg-white text-ink py-3 px-6 text-sm tracking-widest uppercase font-medium hover:bg-white/90 transition-colors duration-200 rounded-sm">
+              Send Message
+            </button>
+            <p id="form-msg" class="text-xs text-center text-white/50 hidden"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Footer ─────────────────────────────────────── -->
+  <!-- source: components/footer.html -->
+  <footer class="bg-ink text-white/40 border-t border-white/10 py-8">
+    <div class="max-w-7xl mx-auto px-6 lg:px-24 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+      <span>© 2024 Alex Nova. All rights reserved.</span>
+      <span>Designed &amp; built with care</span>
+    </div>
+  </footer>
+
+  <!-- ── Scripts (ES modules) ────────────────────────── -->
+  <script type="module" src="js/main.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,4 @@
+/* ─── About ──────────────────────────────────────────── */
+.about-photo {
+  filter: grayscale(100%) contrast(1.05);
+}

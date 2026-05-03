@@ -1,0 +1,8 @@
+/* ─── Services ───────────────────────────────────────── */
+.service-card {
+  transition: background 0.25s;
+}
+
+.service-card:hover {
+  background: #f9fafb;
+}

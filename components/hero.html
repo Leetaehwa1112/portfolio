@@ -1,0 +1,79 @@
+<section id="hero" class="relative min-h-screen flex flex-col overflow-hidden pt-16">
+
+  <!-- Vertical left label -->
+  <div class="vertical-label-left absolute left-4 lg:left-8 top-1/2 -translate-y-1/2 hidden lg:flex items-center gap-3 z-10">
+    <span class="text-xs tracking-[0.3em] text-muted uppercase writing-vertical">Product Designer</span>
+    <div class="h-16 w-px bg-border"></div>
+  </div>
+
+  <!-- Vertical right label -->
+  <div class="vertical-label-right absolute right-4 lg:right-8 top-1/2 -translate-y-1/2 hidden lg:flex items-center gap-3 z-10">
+    <div class="h-16 w-px bg-border"></div>
+    <span class="text-xs tracking-[0.3em] text-muted writing-vertical">2024</span>
+  </div>
+
+  <!-- Main Hero Content -->
+  <div class="flex-1 flex flex-col lg:flex-row max-w-7xl mx-auto w-full px-6 lg:px-24 py-12 lg:py-0">
+
+    <!-- Left: Text -->
+    <div class="flex-1 flex flex-col justify-center relative z-10 order-2 lg:order-1">
+
+      <!-- Stats -->
+      <div class="flex gap-8 mb-8 lg:mb-12 fade-in-up" style="animation-delay: 0.1s;">
+        <div>
+          <div class="text-2xl font-serif leading-none">
+            +<span class="counter" data-target="200">0</span>
+          </div>
+          <div class="text-xs text-muted mt-1 tracking-wide">Project completed</div>
+        </div>
+        <div>
+          <div class="text-2xl font-serif leading-none">
+            +<span class="counter" data-target="50">0</span>
+          </div>
+          <div class="text-xs text-muted mt-1 tracking-wide">Startup raised</div>
+        </div>
+      </div>
+
+      <!-- Hello -->
+      <h1 class="hero-title font-serif leading-none text-ink fade-in-up" style="animation-delay: 0.2s;">
+        Hello
+      </h1>
+
+      <!-- Subtitle -->
+      <p class="text-base lg:text-lg text-muted mt-4 lg:mt-6 font-light fade-in-up" style="animation-delay: 0.35s;">
+        — It's Alex Nova, a design wizard
+      </p>
+
+      <!-- Scroll Down -->
+      <div class="mt-12 lg:mt-20 fade-in-up" style="animation-delay: 0.5s;">
+        <a href="#about" class="scroll-down-link inline-flex items-center gap-2 text-xs text-muted tracking-widest uppercase hover:text-ink transition-colors duration-200">
+          Scroll down
+          <span class="scroll-arrow">↓</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Right: Photo -->
+    <div class="flex-shrink-0 w-full lg:w-[45%] flex items-end justify-center lg:justify-end relative order-1 lg:order-2 mb-8 lg:mb-0">
+      <div class="photo-container relative">
+        <div class="photo-placeholder w-64 sm:w-72 lg:w-80 xl:w-96 aspect-[3/4] bg-gradient-to-b from-gray-200 to-gray-400 relative overflow-hidden rounded-sm">
+          <svg viewBox="0 0 300 400" fill="none" xmlns="http://www.w3.org/2000/svg" class="absolute inset-0 w-full h-full">
+            <rect width="300" height="400" fill="#d1d5db"/>
+            <ellipse cx="150" cy="310" rx="100" ry="120" fill="#9ca3af"/>
+            <path d="M80 290 Q100 260 120 250 L150 270 L180 250 Q200 260 220 290 L240 400 H60 Z" fill="#6b7280"/>
+            <path d="M130 250 L150 270 L170 250 L160 240 L150 260 L140 240 Z" fill="#e5e7eb"/>
+            <rect x="138" y="210" width="24" height="40" rx="8" fill="#9ca3af"/>
+            <ellipse cx="150" cy="190" rx="52" ry="60" fill="#b0b7c3"/>
+            <ellipse cx="150" cy="148" rx="54" ry="36" fill="#4b5563"/>
+            <path d="M96 168 Q90 140 100 120 Q120 90 150 88 Q180 90 200 120 Q210 140 204 168" fill="#4b5563"/>
+            <rect x="118" y="188" width="26" height="16" rx="8" stroke="#374151" stroke-width="2" fill="none"/>
+            <rect x="156" y="188" width="26" height="16" rx="8" stroke="#374151" stroke-width="2" fill="none"/>
+            <line x1="144" y1="196" x2="156" y2="196" stroke="#374151" stroke-width="2"/>
+            <line x1="108" y1="196" x2="118" y2="196" stroke="#374151" stroke-width="1.5"/>
+            <line x1="182" y1="196" x2="192" y2="196" stroke="#374151" stroke-width="1.5"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

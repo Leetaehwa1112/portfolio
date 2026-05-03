@@ -1,0 +1,8 @@
+/* ─── Portfolio cards ────────────────────────────────── */
+.portfolio-card {
+  transition: transform 0.3s ease;
+}
+
+.portfolio-card:hover {
+  transform: translateY(-4px);
+}

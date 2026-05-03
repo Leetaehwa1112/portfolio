@@ -1,0 +1,30 @@
+/* ─── Navbar ─────────────────────────────────────────
+   Scroll shadow toggled by js/navbar.js via .scrolled
+   Active link highlighted via .active class
+─────────────────────────────────────────────────────── */
+#navbar.scrolled {
+  box-shadow: 0 1px 16px rgba(0, 0, 0, 0.06);
+}
+
+.nav-link.active,
+.mobile-nav-link.active {
+  color: #111111;
+  font-weight: 500;
+}
+
+/* ─── Hamburger open state ───────────────────────────
+   Toggled by js/navbar.js when mobile menu opens
+─────────────────────────────────────────────────────── */
+#hamburger.open .ham-line:nth-child(1) {
+  transform: translateY(6px) rotate(45deg);
+  width: 24px;
+}
+
+#hamburger.open .ham-line:nth-child(2) {
+  opacity: 0;
+}
+
+#hamburger.open .ham-line:nth-child(3) {
+  transform: translateY(-6px) rotate(-45deg);
+  width: 24px;
+}

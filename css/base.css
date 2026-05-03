@@ -1,0 +1,81 @@
+/* ─── Reset & Base ─────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: #111111;
+  background: #ffffff;
+}
+
+/* ─── Typography ───────────────────────────────────── */
+.font-serif,
+h1, h2, h3 {
+  font-family: 'DM Serif Display', serif;
+}
+
+em {
+  font-style: italic;
+}
+
+/* ─── Vertical text ────────────────────────────────── */
+.writing-vertical {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  transform: rotate(180deg);
+}
+
+/* ─── Scroll-reveal ──────────────────────────────────
+   Applied to any .reveal element;
+   toggled to .visible by IntersectionObserver in js/scroll.js
+─────────────────────────────────────────────────────── */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ─── Fade-in-up (hero — CSS-driven, no JS) ─────────── */
+.fade-in-up {
+  opacity: 0;
+  transform: translateY(24px);
+  animation: fadeInUp 0.7s ease forwards;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ─── Section label ─────────────────────────────────── */
+.section-label {
+  border-bottom: none;
+}
+
+/* ─── Skill tags ────────────────────────────────────── */
+.skill-tag {
+  display: inline-block;
+  border: 1px solid #e5e5e5;
+  padding: 6px 14px;
+  font-size: 12px;
+  letter-spacing: 0.05em;
+  color: #666;
+  border-radius: 999px;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.skill-tag:hover {
+  background: #111111;
+  color: #ffffff;
+  border-color: #111111;
+}
